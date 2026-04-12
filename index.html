@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emine Çabuk Makeup</title>
+  <meta name="description"
+    content="Emine Çabuk Makeup için hazırlanmış lüks, modern ve tek sayfalık profesyonel makyaj sanatçısı web sitesi.">
+
+  <!-- Google Fonts: Başlıklarda Playfair Display, metinlerde Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome: Sosyal medya ikonları için -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8NB0yQ9Q0n5IC5VYlFQ+LhK7FQjWfeg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <style>
+    /* Temel renkler ve tasarım değişkenleri */
+    :root {
+      --ivory: #fdf5ec;
+      --cream: #F3E4C9;
+      --nude: #ecdcca;
+      --pearl: #fdf5ec;
+      --powder: #d4bba8;
+      --powder-deep: #A98B76;
+      --text: #A98B76;
+      --text-soft: #c4a992;
+      --line: rgba(169, 139, 118, 0.18);
+      --glass: rgba(243, 228, 201, 0.55);
+      --glass-strong: rgba(253, 245, 236, 0.82);
+      --shadow: 0 22px 55px rgba(169, 139, 118, 0.14);
+      --radius-xl: 32px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --container: 1180px;
+      --transition: 260ms ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(243, 228, 201, 0.72), transparent 32%),
+        radial-gradient(circle at bottom right, rgba(212, 187, 168, 0.28), transparent 28%),
+        linear-gradient(135deg, #F3E4C9 0%, #f7ece0 48%, #F3E4C9 100%);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(18px);
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.5;
+    }
+
+    body::before {
+      width: 18rem;
+      height: 18rem;
+      top: 4rem;
+      left: -8rem;
+      background: linear-gradient(135deg, rgba(243, 228, 201, 0.58), rgba(243, 228, 201, 0));
+    }
+
+    body::after {
+      width: 20rem;
+      height: 20rem;
+      right: -8rem;
+      bottom: 5rem;
+      background: linear-gradient(135deg, rgba(212, 187, 168, 0.28), rgba(243, 228, 201, 0));
+    }
+
+    img,
+    iframe {
+      display: block;
+      width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    section {
+      position: relative;
+      z-index: 1;
+      padding: 5.5rem 1.25rem;
+    }
+
+    .container {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+    }
+
+    .glass {
+      background: linear-gradient(180deg, var(--glass-strong), var(--glass));
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    .section-intro {
+      margin-bottom: 2.4rem;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      color: var(--powder-deep);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 2.25rem;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(169, 139, 118, 0), rgba(169, 139, 118, 0.9));
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2rem, 4vw, 3.8rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+      text-wrap: balance;
+    }
+
+    .section-text {
+      max-width: 42rem;
+      color: var(--text-soft);
+      font-size: 1rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      border-radius: 999px;
+      padding: 0.95rem 1.55rem;
+      border: 1px solid transparent;
+      font-weight: 600;
+      transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background var(--transition),
+        border-color var(--transition),
+        color var(--transition);
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-3px);
+    }
+
+    /* Üst menü */
+    .site-header {
+      position: static;
+      padding: 0.75rem 1rem 0;
+    }
+
+    .nav-shell {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+      border-radius: var(--radius-xl);
+      padding: 1.4rem 1.5rem 1.1rem;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      align-items: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .brand-mark {
+      width: clamp(16rem, 36vw, 26rem);
+      height: auto;
+      flex: 0 0 auto;
+      overflow: hidden;
+      border-radius: 0;
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem 1rem;
+      font-size: 0.9rem;
+      color: var(--text-soft);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 0.2rem;
+      transition: color var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(212, 187, 168, 0), rgba(169, 139, 118, 0.95), rgba(212, 187, 168, 0));
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    /* Hizmet kartları alanı */
+    .services-grid {
+      display: grid;
+      gap: 1.2rem;
+    }
+
+    .service-card {
+      position: relative;
+      padding: 1.7rem;
+      border-radius: var(--radius-lg);
+      transition: transform var(--transition), box-shadow var(--transition);
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(253, 245, 236, 0.36), rgba(212, 187, 168, 0.12));
+      opacity: 0;
+      transition: opacity var(--transition);
+      pointer-events: none;
+    }
+
+    .service-card:hover,
+    .service-card:focus-within {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 44px rgba(169, 139, 118, 0.16);
+    }
+
+    .service-card:hover::before,
+    .service-card:focus-within::before {
+      opacity: 1;
+    }
+
+    .service-index {
+      display: inline-flex;
+      width: 2.4rem;
+      height: 2.4rem;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(243, 228, 201, 0.8), rgba(212, 187, 168, 0.3));
+      color: var(--powder-deep);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .service-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 1.5rem;
+      line-height: 1.15;
+      margin-bottom: 0.8rem;
+    }
+
+    .service-card p {
+      color: var(--text-soft);
+      font-size: 0.96rem;
+    }
+
+    /* Portfolyo galeri slider alanı */
+    .gallery-slider-wrap {
+      position: relative;
+    }
+
+    /* Okları tutacak katman — overflow yok, butonlar kesilmez */
+    .gallery-slider-outer {
+      position: relative;
+      padding: 0 1.6rem;
+    }
+
+    @media (max-width: 699px) {
+      .gallery-slider-outer {
+        padding: 0;
+      }
+    }
+
+    .gallery-track-clip {
+      overflow: hidden;
+      border-radius: var(--radius-xl);
+    }
+
+    .gallery-track {
+      display: flex;
+      transition: transform 520ms cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+
+    .gallery-slide {
+      flex: 0 0 100%;
+      padding: 0 0.45rem;
+      box-sizing: border-box;
+    }
+
+    @media (min-width: 700px) {
+      .gallery-slide {
+        flex: 0 0 50%;
+      }
+    }
+
+    @media (min-width: 980px) {
+      .gallery-slide {
+        flex: 0 0 33.333%;
+      }
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.6rem;
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, rgba(253, 245, 236, 0.98), rgba(243, 228, 201, 0.92));
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 520ms ease, filter 520ms ease;
+    }
+
+    .gallery-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(243, 228, 201, 0), rgba(169, 139, 118, 0.18));
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+      filter: saturate(1.06);
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    /* Slider ok butonları — dışarıda, kırpılmaz */
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      border: 1.5px solid rgba(169, 139, 118, 0.45);
+      background: rgba(253, 245, 236, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--powder-deep);
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 22px rgba(169, 139, 118, 0.18);
+      transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+    }
+
+    .slider-btn:hover {
+      background: #fdf5ec;
+      box-shadow: 0 10px 28px rgba(169, 139, 118, 0.26);
+      transform: translateY(-50%) scale(1.08);
+    }
+
+    /* Butonları track dışına taşı */
+    .slider-btn-prev {
+      left: -1.35rem;
+    }
+
+    .slider-btn-next {
+      right: -1.35rem;
+    }
+
+    /* Mobilde butonları içeride tut */
+    @media (max-width: 699px) {
+      .slider-btn-prev {
+        left: 0.5rem;
+      }
+
+      .slider-btn-next {
+        right: 0.5rem;
+      }
+    }
+
+    /* Slider alt satır: noktalar + kaydır */
+    .slider-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1.8rem;
+    }
+
+    .swipe-hint {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--text-soft);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      opacity: 0.75;
+    }
+
+    /* Slider nokta göstergeleri */
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.55rem;
+    }
+
+    .slider-dot {
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 50%;
+      background: var(--powder);
+      border: none;
+      cursor: pointer;
+      transition: background var(--transition), width var(--transition);
+      padding: 0;
+    }
+
+    .slider-dot.active {
+      background: var(--powder-deep);
+      width: 1.6rem;
+      border-radius: 999px;
+    }
+
+    /* Video ve eğitim bölümü */
+    .video-grid {
+      display: grid;
+      gap: 1.4rem;
+      align-items: center;
+    }
+
+    .video-frame,
+    .video-copy {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .video-frame {
+      padding: 0.9rem;
+    }
+
+    .video-inner {
+      overflow: hidden;
+      border-radius: 1.35rem;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, rgba(243, 228, 201, 0.88), rgba(253, 245, 236, 0.7));
+    }
+
+    .video-inner iframe {
+      height: 100%;
+      border: 0;
+    }
+
+    .video-copy {
+      padding: 1.8rem;
+    }
+
+    .video-copy h3 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .video-copy p {
+      color: var(--text-soft);
+      margin-bottom: 1rem;
+    }
+
+    .video-list {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.2rem;
+    }
+
+    .video-list li {
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+      color: var(--text-soft);
+      padding: 0.95rem 1rem;
+      border-radius: var(--radius-md);
+      background: rgba(243, 228, 201, 0.42);
+      border: 1px solid var(--line);
+    }
+
+    .video-list i {
+      color: var(--powder-deep);
+      margin-top: 0.15rem;
+    }
+
+    /* Video slide item */
+    .video-slide-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.6rem;
+      aspect-ratio: 9 / 16;
+      background: var(--nude);
+      box-shadow: var(--shadow);
+    }
+
+    .video-slide-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Eğitim bölümü */
+    .egitim-card {
+      border-radius: var(--radius-xl);
+      padding: 3rem 2rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .egitim-card .section-text {
+      max-width: 38rem;
+    }
+
+    /* Hakkımda alanı */
+    .about-grid {
+      display: grid;
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .portrait-card {
+      padding: 0.95rem;
+      border-radius: var(--radius-xl);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .portrait-image {
+      position: relative;
+      flex: 1;
+      min-height: 28rem;
+      border-radius: 1.8rem;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(253, 245, 236, 0.2), rgba(169, 139, 118, 0.12));
+    }
+
+    .portrait-image img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portrait-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(253, 245, 236, 0.05), rgba(169, 139, 118, 0.18));
+      pointer-events: none;
+    }
+
+    .about-copy p {
+      color: var(--text-soft);
+      margin-bottom: 1rem;
+    }
+
+    .about-points {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.45rem;
+    }
+
+    .about-points li {
+      padding: 1rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: rgba(243, 228, 201, 0.42);
+      border: 1px solid var(--line);
+      color: var(--text-soft);
+    }
+
+    /* İletişim ve çalışma saatleri alanı */
+    .contact-grid {
+      display: grid;
+      gap: 1.3rem;
+    }
+
+    .contact-card,
+    .hours-card {
+      padding: 1.7rem;
+      border-radius: var(--radius-lg);
+    }
+
+    .hours-list {
+      display: grid;
+      gap: 0.8rem;
+      margin-top: 1.3rem;
+    }
+
+    .hours-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--text-soft);
+    }
+
+    .hours-row strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .whatsapp-button {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, rgba(169, 139, 118, 0.98), rgba(143, 113, 92, 0.96));
+      color: #fdf5ec;
+      box-shadow: 0 18px 38px rgba(169, 139, 118, 0.28);
+      animation: pulse 2.4s infinite;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus-visible {
+      box-shadow: 0 22px 42px rgba(169, 139, 118, 0.36);
+    }
+
+    .contact-note {
+      margin-top: 1rem;
+      color: var(--text-soft);
+      font-size: 0.95rem;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 0.85rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-links a {
+      width: 3rem;
+      height: 3rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(243, 228, 201, 0.52);
+      border: 1px solid var(--line);
+      transition: transform var(--transition), background var(--transition), border-color var(--transition);
+    }
+
+    .social-links a:hover,
+    .social-links a:focus-visible {
+      transform: translateY(-3px);
+      background: rgba(212, 187, 168, 0.52);
+      border-color: rgba(169, 139, 118, 0.24);
+    }
+
+    .social-links i {
+      font-size: 1.15rem;
+    }
+
+    /* Alt bilgi alanı */
+    footer {
+      position: relative;
+      z-index: 1;
+      padding: 0 1.25rem 2.5rem;
+    }
+
+    .footer-shell {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+      padding-top: 1.4rem;
+      border-top: 1px solid rgba(169, 139, 118, 0.2);
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.92rem;
+    }
+
+    /* Sayfa içi animasyonlar */
+    @keyframes fade-up {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        box-shadow: 0 18px 38px rgba(169, 139, 118, 0.28);
+      }
+
+      50% {
+        box-shadow: 0 20px 46px rgba(169, 139, 118, 0.42);
+      }
+    }
+
+    /* Preloader */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #F3E4C9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.7s ease, visibility 0.7s ease;
+    }
+
+    #preloader.hide {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    #preloader img {
+      width: clamp(16rem, 50vw, 32rem);
+      height: auto;
+      animation: preloader-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes preloader-pop {
+      from {
+        opacity: 0;
+        transform: scale(0.88);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Tablet kırılımı */
+    @media (min-width: 700px) {
+      section {
+        padding: 6rem 1.5rem;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .video-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* Masaüstü kırılımı */
+    @media (min-width: 980px) {
+      .services-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .about-grid {
+        gap: 2.4rem;
+        grid-template-columns: 1fr 1.2fr;
+      }
+    }
+
+    /* Hareket hassasiyeti olan kullanıcılar için */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Açılış preloader ekranı -->
+  <div id="preloader" aria-hidden="true">
+    <img src="img/emine_cabuk_son.png" alt="Emine Çabuk Makeup">
+  </div>
+
+  <!-- Üst navigasyon -->
+  <header class="site-header">
+    <div class="nav-shell glass">
+      <div class="nav-bar">
+        <a class="brand" href="#hakkimda" aria-label="Emine Çabuk Makeup ana sayfa">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="img/emine_cabuk_son.png" alt="Emine Çabuk Makeup logosu">
+          </span>
+        </a>
+        <nav aria-label="Ana menü">
+          <ul class="nav-links">
+            <li><a href="#hakkimda">Ana Sayfa</a></li>
+            <li><a href="#hizmetler">Hizmetler</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#videolar">Videolar</a></li>
+            <li><a href="#hakkimda">Hakkımızda</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hakkımda alanı -->
+    <section id="hakkimda">
+      <div class="container about-grid">
+        <div class="portrait-card glass">
+          <div class="portrait-image">
+            <img src="img/IMG_9245.jpg" alt="Emine Çabuk çalışma anı">
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="section-label">Hakkımda</span>
+          <h2 class="section-title">2012'den bu yana güzelliği bir sanat olarak yaşatıyorum.</h2>
+          <p>
+            3 Ağustos 1994 doğumlu olan Emine Çabuk, güzellik ve estetik alanına duyduğu güçlü ilgiyle 2012 yılında profesyonel kariyerine saç ve makyaj sektöründe adım atmıştır. Mesleki yolculuğunun ilk yıllarında hem saç hem de makyaj alanında aktif olarak çalışarak; farklı yüz tipleri, cilt yapıları ve stil beklentileri üzerinde derin bir deneyim ve güçlü bir teknik altyapı kazanmıştır.
+          </p>
+          <p>
+            Zaman içerisinde makyajın yalnızca bir uygulama değil; estetik bakış açısı, teknik bilgi ve sanatsal yorumun birleşimi olduğuna inanarak kariyerini bu alanda uzmanlaşma yönünde şekillendirmiştir. Sürekli gelişimi temel prensip haline getiren Emine Çabuk, sektördeki yenilikleri ve trendleri yakından takip ederek hizmet kalitesini her zaman üst seviyede tutmayı hedeflemektedir.
+          </p>
+          <p>
+            Kurucusu olduğu saç ve makyaj stüdyosunda, hizmet anlayışını standart uygulamaların ötesine taşıyarak danışanlarına özel, özenli ve butik bir deneyim sunmaktadır. Stüdyosunda oluşturduğu profesyonel ekip, Emine Çabuk'un benimsediği estetik yaklaşım, disiplin ve kalite standartları doğrultusunda titizlikle yetiştirilmiştir. Her ekip üyesi; teknik yeterlilik, hijyen standartları, iletişim dili ve müşteri memnuniyeti konularında aynı hassasiyetle hizmet vermektedir.
+          </p>
+          <p>
+            Her yüzün kendine özgü bir karakteri ve güzelliği olduğuna inanan Emine Çabuk, çalışmalarında doğallığı ön planda tutan, kişiye özel analizlerle en doğru uygulamayı belirleyen bir yaklaşım benimsemektedir. Makyajın yalnızca dış görünüşü değil, kişinin kendine olan güvenini ve duruşunu da güçlendiren önemli bir unsur olduğuna inanarak, her dokunuşunda bu etkiyi ön planda tutmaktadır.
+          </p>
+          <p>
+            Bugün, özellikle gelin makyajı ve özel gün makyajlarının yanı sıra profesyonel saç tasarımı hizmetleriyle de bütüncül bir güzellik deneyimi sunulmaktadır. Yüz hatlarını en doğru şekilde ortaya çıkaran makyaj uygulamaları, saç tasarımı ile uyum içinde planlanarak kişiye özel bir stil oluşturulmaktadır. Temel hedef; her kadının kendini özel, güçlü, özgüvenli ve en iyi hissettiği deneyimi yaşamasını sağlamaktır. Emine Çabuk ve ekibi, her detayı özenle planlanan bu sürecin kusursuz bir şekilde ilerlemesi için titizlikle çalışmaya devam etmektedir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim ve çalışma saatleri alanı -->
+    <section id="iletisim">
+      <div class="container contact-grid">
+        <div class="contact-card glass">
+          <span class="section-label">İletişim</span>
+          <h2 class="section-title">Tüm özel gün saç ve makyaj hizmetleri için bizimle iletişime geçin.</h2>
+          <p class="section-text">
+            Düğün tarihi, etkinlik türü veya eğitim içeriğiyle ilgili kısa bilginizi paylaşın; size en uygun planlama
+            ile dönüş sağlayayım.
+          </p>
+          <a class="button whatsapp-button" href="https://wa.me/905010669691" target="_blank" rel="noopener noreferrer">
+            WhatsApp ile Randevu Al
+          </a>
+          <div class="social-links" aria-label="Sosyal medya bağlantıları">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram hesabı">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer"
+              aria-label="Pinterest hesabı">
+              <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hours-card glass">
+          <span class="section-label">Çalışma Saatleri</span>
+          <h2 class="section-title">Her randevu için özenle ayrılmış, planlı ve sakin bir hazırlık süreci.</h2>
+          <div class="hours-list" role="list" aria-label="Çalışma saatleri listesi">
+            <div class="hours-row" role="listitem"><strong>Pazartesi</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Salı</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Çarşamba</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Perşembe</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Cuma</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Cumartesi</strong><span>10:00 - 18:00</span></div>
+            <div class="hours-row" role="listitem"><strong>Pazar</strong><span>10:00 - 18:00</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hizmetler alanı -->
+    <section id="hizmetler">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-label">Hizmetlerimiz</span>
+          <h2 class="section-title">Her davete, her kareye ve her anıya yakışan zarif makyaj tasarımları.</h2>
+          <p class="section-text">
+            Cilt dokusunu bozmadan ışığı öne çıkaran, yüz hatlarını incelikle vurgulayan ve kişisel stilinizi
+            merkeze alan profesyonel uygulamalar sunuyoruz.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass">
+            <span class="service-index">01</span>
+            <h3>Gelin Makyajı</h3>
+            <p>
+              Düğün gününüzün duygusunu taşıyan; kalıcı, fotoğrafta kusursuz ve teninizle uyumlu bir gelin görünümü.
+            </p>
+          </article>
+
+          <article class="service-card glass">
+            <span class="service-index">02</span>
+            <h3>Moda &amp; Editoryal</h3>
+            <p>
+              Moda çekimleri, kampanyalar ve yaratıcı projeler için modern çizgilerle hazırlanmış güçlü görsel anlatım.
+            </p>
+          </article>
+
+          <article class="service-card glass">
+            <span class="service-index">03</span>
+            <h3>Özel Gün Makyajı</h3>
+            <p>
+              Nişan, davet, mezuniyet ve özel kutlamalar için dengeli ışıltı ve etkileyici bitiş sağlayan uygulamalar.
+            </p>
+          </article>
+
+          <article class="service-card glass">
+            <span class="service-index">04</span>
+            <h3>Makyaj Atölyesi</h3>
+            <p>
+              Profesyoneller ve kendini geliştirmek isteyenler için teknik odaklı, ilham verici ve uygulamalı eğitimler.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolyo galeri alanı -->
+    <section id="galeri">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-label">Galeri</span>
+          <h2 class="section-title">Işığı, teni ve ifadeyi merkeze alan seçkin makyaj çalışmaları.</h2>
+          <p class="section-text">
+            Her çalışma; doğal güzelliği koruyan, detaylarda ise güçlü bir estetik hissi veren özel dokunuşlarla
+            şekillenir.
+          </p>
+        </div>
+
+        <div class="gallery-slider-wrap" aria-label="Galeri slayt gösterisi" aria-roledescription="carousel">
+          <div class="gallery-slider-outer" id="gallerySlider">
+
+            <!-- Sadece track kırpılıyor -->
+            <div class="gallery-track-clip">
+              <div class="gallery-track" id="galleryTrack" aria-live="polite">
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_1902.jpg" alt="Profesyonel gelin makyajı çalışması">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_4296.jpg" alt="Editoryal makyaj detayı">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_4311.jpg" alt="Özel gün makyajı portresi">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/987BE055-DBC6-4524-A3A7-1366F3DD4759.jpg" alt="Lüks güzellik çekimi">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_4413.jpg" alt="Moda çekimi makyaj uygulaması">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="6 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_9946.jpg" alt="Profesyonel makyaj yakın plan">
+                  </figure>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="7 / 7">
+                  <figure class="gallery-item">
+                    <img src="img/IMG_9947.jpg" alt="Yumuşak tonlarda makyaj tasarımı">
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="slider-footer">
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slayt seçimi"></div>
+            <span class="swipe-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Kaydır</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Galeri -->
+    <section id="videolar">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-label">Video Galeri</span>
+          <h2 class="section-title">Çalışmalardan kareler.</h2>
+        </div>
+
+        <div class="gallery-slider-wrap" aria-label="Video slayt gösterisi" aria-roledescription="carousel">
+          <div class="gallery-slider-outer" id="videoSlider">
+            <div class="gallery-track-clip">
+              <div class="gallery-track" id="videoTrack" aria-live="polite">
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 / 5">
+                  <div class="video-slide-item">
+                    <video src="img/Asl%20.mp4" playsinline muted loop preload="metadata"></video>
+                  </div>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 / 5">
+                  <div class="video-slide-item">
+                    <video src="img/Asal%202.mp4" playsinline muted loop preload="metadata"></video>
+                  </div>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 / 5">
+                  <div class="video-slide-item">
+                    <video src="img/Bet%C3%BCl.mp4" playsinline muted loop preload="metadata"></video>
+                  </div>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 / 5">
+                  <div class="video-slide-item">
+                    <video src="img/Buse.mp4" playsinline muted loop preload="metadata"></video>
+                  </div>
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 / 5">
+                  <div class="video-slide-item">
+                    <video src="img/Buseee.mp4" playsinline muted loop preload="metadata"></video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slider-footer">
+            <div class="slider-dots" id="videoDots" role="tablist" aria-label="Video seçimi"></div>
+            <span class="swipe-hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Kaydır</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eğitim bölümü -->
+    <section id="egitim">
+      <div class="container">
+        <div class="egitim-card glass">
+          <span class="section-label">Eğitim</span>
+          <h2 class="section-title">Profesyonel makyaj eğitimi almak ister misiniz?</h2>
+          <p class="section-text">
+            Birebir ve grup eğitimlerimde cilt hazırlığından editoryal tekniklere, gelin makyajından moda çekimlerine
+            kadar kapsamlı bir içerik sunuyoruz. Kendi hızınızda, kişisel geri bildirimlerle öğrenin.
+          </p>
+          <a href="#iletisim" class="button whatsapp-button" style="margin-top:1.8rem;">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            Eğitim almak isterseniz bizimle iletişime geçin
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Alt bilgi -->
+  <footer>
+    <div class="footer-shell">
+      <p>&copy; 2026 Emine Çabuk Makeup. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const track = document.getElementById('galleryTrack');
+      const dotsContainer = document.getElementById('sliderDots');
+      const slides = Array.from(track.children);
+      const total = slides.length;
+      let current = 0;
+      let perView = 1;
+      let autoTimer = null;
+
+      function getPerView() {
+        if (window.innerWidth >= 980) return 3;
+        if (window.innerWidth >= 700) return 2;
+        return 1;
+      }
+
+      function maxIndex() {
+        return Math.max(0, total - perView);
+      }
+
+      function goTo(index) {
+        current = Math.max(0, Math.min(index, maxIndex()));
+        const pct = (100 / perView) * current;
+        track.style.transform = 'translateX(-' + pct + '%)';
+        dots.forEach(function (d, i) {
+          d.classList.toggle('active', i === current);
+          d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+        });
+      }
+
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        const count = maxIndex() + 1;
+        dots = [];
+        for (let i = 0; i < count; i++) {
+          const btn = document.createElement('button');
+          btn.className = 'slider-dot' + (i === 0 ? ' active' : '');
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-label', (i + 1) + '. slayta git');
+          btn.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+          btn.addEventListener('click', function () { goTo(i); resetAuto(); });
+          dotsContainer.appendChild(btn);
+          dots.push(btn);
+        }
+      }
+
+      let dots = [];
+
+      function setup() {
+        perView = getPerView();
+        slides.forEach(function (s) {
+          s.style.flex = '0 0 ' + (100 / perView) + '%';
+        });
+        buildDots();
+        goTo(Math.min(current, maxIndex()));
+      }
+
+      function resetAuto() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function () {
+          goTo(current >= maxIndex() ? 0 : current + 1);
+        }, 4000);
+      }
+
+      /* Dokunmatik kaydırma */
+      let touchStartX = 0;
+      track.addEventListener('touchstart', function (e) {
+        touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      track.addEventListener('touchend', function (e) {
+        const diff = touchStartX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 40) {
+          diff > 0 ? goTo(current >= maxIndex() ? 0 : current + 1)
+            : goTo(current > 0 ? current - 1 : maxIndex());
+          resetAuto();
+        }
+      }, { passive: true });
+
+      /* Klavye navigasyonu */
+      document.getElementById('gallerySlider').addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { goTo(current > 0 ? current - 1 : maxIndex()); resetAuto(); }
+        if (e.key === 'ArrowRight') { goTo(current >= maxIndex() ? 0 : current + 1); resetAuto(); }
+      });
+
+      window.addEventListener('resize', function () {
+        const newPer = getPerView();
+        if (newPer !== perView) setup();
+      });
+
+      setup();
+      resetAuto();
+    })();
+  </script>
+
+  <!-- Video slider -->
+  <script>
+    (function () {
+      const track = document.getElementById('videoTrack');
+      const dotsContainer = document.getElementById('videoDots');
+      const slides = Array.from(track.children);
+      const videos = slides.map(function (s) { return s.querySelector('video'); });
+      const total = slides.length;
+      let current = 0;
+      let perView = 1;
+      let dots = [];
+      let autoTimer = null;
+
+      function getPerView() {
+        if (window.innerWidth >= 980) return 3;
+        if (window.innerWidth >= 600) return 2;
+        return 1;
+      }
+
+      function maxIndex() { return Math.max(0, total - perView); }
+
+      function playVisible() {
+        videos.forEach(function (v, i) {
+          if (i >= current && i < current + perView) {
+            v.play().catch(function () {});
+          } else {
+            v.pause();
+            v.currentTime = 0;
+          }
+        });
+      }
+
+      function goTo(index) {
+        current = Math.max(0, Math.min(index, maxIndex()));
+        const pct = (100 / perView) * current;
+        track.style.transform = 'translateX(-' + pct + '%)';
+        dots.forEach(function (d, i) {
+          d.classList.toggle('active', i === current);
+          d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+        });
+        playVisible();
+      }
+
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        dots = [];
+        const count = maxIndex() + 1;
+        for (let i = 0; i < count; i++) {
+          const btn = document.createElement('button');
+          btn.className = 'slider-dot' + (i === 0 ? ' active' : '');
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-label', (i + 1) + '. videoya git');
+          btn.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+          btn.addEventListener('click', function () { goTo(i); });
+          dotsContainer.appendChild(btn);
+          dots.push(btn);
+        }
+      }
+
+      function setup() {
+        perView = getPerView();
+        slides.forEach(function (s) {
+          s.style.flex = '0 0 ' + (100 / perView) + '%';
+        });
+        buildDots();
+        goTo(Math.min(current, maxIndex()));
+      }
+
+      function resetAuto() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function () {
+          goTo(current >= maxIndex() ? 0 : current + 1);
+        }, 4000);
+      }
+
+      let touchStartX = 0;
+      track.addEventListener('touchstart', function (e) {
+        touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      track.addEventListener('touchend', function (e) {
+        const diff = touchStartX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 40) {
+          diff > 0 ? goTo(current >= maxIndex() ? 0 : current + 1)
+            : goTo(current > 0 ? current - 1 : maxIndex());
+        }
+      }, { passive: true });
+
+      window.addEventListener('resize', function () {
+        const newPer = getPerView();
+        if (newPer !== perView) setup();
+      });
+
+      setup();
+      resetAuto();
+    })();
+  </script>
+
+  <!-- Preloader kapat -->
+  <script>
+    (function () {
+      var preloader = document.getElementById('preloader');
+      var hidden = false;
+      function hidePreloader() {
+        if (hidden) return;
+        hidden = true;
+        preloader.classList.add('hide');
+      }
+      preloader.addEventListener('click', hidePreloader);
+      preloader.addEventListener('touchstart', hidePreloader, { passive: true });
+      if (document.readyState === 'complete') {
+        setTimeout(hidePreloader, 800);
+      } else {
+        window.addEventListener('load', function () {
+          setTimeout(hidePreloader, 800);
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
